@@ -29,7 +29,7 @@ A modern, fully responsive portfolio website showcasing my work as a Frontend De
 
 1. Clone the repository:
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/ashwanisah12/ashwanisah-portfolio.git
 cd portfolio
 ```
 
