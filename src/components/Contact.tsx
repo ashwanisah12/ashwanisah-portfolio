@@ -148,7 +148,7 @@ const Contact = () => {
                     minLength: { value: 2, message: "Name must be at least 2 characters" },
                   })}
                   className="w-full px-4 py-3 rounded-lg bg-background border border-border focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all"
-                  placeholder="John Doe"
+                  placeholder="Enter your full name"
                 />
                 {errors.name && (
                   <p className="text-destructive text-sm mt-1">{errors.name.message}</p>
@@ -170,7 +170,7 @@ const Contact = () => {
                     },
                   })}
                   className="w-full px-4 py-3 rounded-lg bg-background border border-border focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all"
-                  placeholder="john@example.com"
+                  placeholder="your.email@example.com"
                 />
                 {errors.email && (
                   <p className="text-destructive text-sm mt-1">{errors.email.message}</p>

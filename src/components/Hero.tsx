@@ -76,7 +76,7 @@ const Hero = () => {
               transition={{ delay: 0.4 }}
               className="text-xl sm:text-2xl lg:text-3xl mb-6 min-h-[2.5rem]"
             >
-              <span className="text-muted-foreground">I build with </span>
+              <span className="text-muted-foreground">What am I? </span>
               <span className="text-gradient font-semibold">{currentText}</span>
               <span className="animate-pulse">|</span>
             </motion.div>
