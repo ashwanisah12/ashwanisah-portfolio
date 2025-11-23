@@ -13,9 +13,10 @@ const Skills = () => {
     { name: "UI/UX Design", level: 75, category: "Design" },
     { name: "Git & GitHub", level: 85, category: "Tools" },
     { name: "Python", level: 70, category: "Programming" },
+     {name: "Java", level: 80, category: "Programming" },
     { name: "C", level: 75, category: "Programming" },
-    { name: "Kali Linux", level: 65, category: "Cybersecurity" },
-    { name: "Shell Scripting", level: 60, category: "Tools" },
+    { name: "Kali Linux", level: 90, category: "Cybersecurity" },
+    { name: "Shell Scripting", level: 80, category: "Tools" },
   ];
 
   const categories = Array.from(new Set(skills.map((s) => s.category)));

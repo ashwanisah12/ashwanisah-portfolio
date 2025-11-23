@@ -6,7 +6,7 @@ import profile from "../assets/profile.jpg";
 const Hero = () => {
   const [currentText, setCurrentText] = useState("");
   const [currentIndex, setCurrentIndex] = useState(0);
-  const technologies = ["HTML", "CSS", "JavaScript", "React", "UI/UX"];
+  const technologies = ["Web Developer", "Cyber Security Enthusiast", "UI/UX Designer"];
 
   useEffect(() => {
     const text = technologies[currentIndex];
@@ -76,7 +76,7 @@ const Hero = () => {
               transition={{ delay: 0.4 }}
               className="text-xl sm:text-2xl lg:text-3xl mb-6 min-h-[2.5rem]"
             >
-              <span className="text-muted-foreground">What am I? </span>
+              <span className="text-muted-foreground">I am a </span>
               <span className="text-gradient font-semibold">{currentText}</span>
               <span className="animate-pulse">|</span>
             </motion.div>

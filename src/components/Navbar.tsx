@@ -48,7 +48,7 @@ const Navbar = () => {
             className="text-2xl font-bold text-gradient"
             whileHover={{ scale: 1.05 }}
           >
-            AS
+            Portfolio
           </motion.a>
 
           <div className="hidden md:flex items-center space-x-1 lg:space-x-2">

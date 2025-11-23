@@ -55,7 +55,7 @@ const About = () => {
               <img
                 src={profile}
                 alt="Ashwani Sah"
-                className="relative w-full max-w-md rounded-2xl glass-card p-2 shadow-2xl"
+                className="relative w-full max-w-md rounded-2xl glass-card p-2 shadow-2xl "
               />
             </div>
           </motion.div>

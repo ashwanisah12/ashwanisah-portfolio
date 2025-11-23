@@ -26,7 +26,7 @@ const Projects = () => {
       repoLink: "https://github.com/ashwanisah",
     },
     {
-      title: "Responsive Portfolio Website",
+      title: "Password encryption ",
       description:
         "A modern, fully responsive portfolio website showcasing web development projects and skills. Built with HTML5, CSS3, and JavaScript, featuring smooth animations, mobile-first design, and optimized performance for all devices.",
       tech: ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
